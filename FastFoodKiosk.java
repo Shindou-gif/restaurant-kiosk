@@ -31,7 +31,7 @@ import javax.swing.JScrollPane;
 import javax.swing.JTextField;
 import javax.swing.SwingUtilities;
 
-public class FastFoodKiosk implements Runnable {
+public class restaurantkiosk implements Runnable {
 
 	public static void main(String[] args) {
 		SwingUtilities.invokeLater(new FastFoodKiosk());
@@ -616,3 +616,4 @@ public class FastFoodKiosk implements Runnable {
 	}
 
 }
+
